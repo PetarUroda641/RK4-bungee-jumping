@@ -66,7 +66,7 @@ def RK4_sustav_Bungee(f1,f2,x_0,v_0,t1,t2,N):
     return [lista_t,lista_x,lista_v,lista_a]        # Nakon izvršenih svih iteracije funkcija vraća popunjene liste vremena, položaja brzine i akceleracije
 
 # POZIV FUNKCIJE RK4
-t,x,v,a=RK4_sustav_Bungee(pad_s_uzetom,elasticna,-1e-2,0,0,4,50000)
+t,x,v,a=RK4_sustav_Bungee(pad_s_uzetom,elasticna,0,0,0,4,50000)
 
 # ČITANJE EKSPERIMENTALNIH PODATAKA IZ EXCELA
 file_path = "rezultati mjerenja završni.xlsx"
@@ -106,4 +106,5 @@ plt.ylabel("$a_x$(t) [m/s^2]")
 plt.xlabel("t [s]")
 plt.grid()
 plt.savefig("V1_a_t_Bungee.png")
+
 plt.close()
